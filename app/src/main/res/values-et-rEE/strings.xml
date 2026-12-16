@@ -213,7 +213,7 @@
     <string name="sources_management_source_blocked_badge">Blokeeritud</string>
     <string name="sources_management_metadata_unavailable">Metaandmed puuduvad</string>
     <string name="sources_management_bundle_missing_badge">Ei ole allalaaditud</string>
-    <string name="sources_management_metadata_unavailable_hint">Uusima versiooni kontrollimist ei õnnestunud. Paigutamine installitud paketiga toimib ikka ning järgmine uuenduskontroll proovib uuesti</string>
+    <string name="sources_management_metadata_unavailable_hint">Uusima versiooni kontrollimine ei õnnestunud. Parandamine installitud paketiga toimib ikka ning järgmine uuenduskontroll proovib uuesti</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Paigapaketti ei õnnestunud alla laadida. Allika URL võib olla vale või fail puudub</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Paigapaketti ei õnnestunud alla laadida. Allika URL võib olla vale või fail puudub. Muutmiseks puuduta</string>
     <string name="sources_management_outdated_manager_badge">Uuenda Morphet</string>
@@ -223,7 +223,7 @@
     <string name="sources_management_signed_by">Allkirjastaja</string>
     <string name="sources_management_signing_key_changed_badge">Võti on muutunud</string>
     <string name="sources_management_signing_key_changed_hint">Uusim versioon ei ole allkirjastatud võtmega, mida see allikas varem kasutas, mistõttu seda ei installitud. Puuduta ülevaatamiseks</string>
-    <string name="sources_management_release_incomplete_badge">Riikutud versioon</string>
+    <string name="sources_management_release_incomplete_badge">Katkenud versioon</string>
     <string name="sources_management_release_incomplete_hint">Uusimal versioonil ei ole paiku, mida Morphe saaks laadida, seega ei installitud seda. Autor peab avaldama parandatud versiooni</string>
     <string name="sources_management_source_enabled">Allikas on lubatud</string>
     <string name="sources_management_source_disabled">Allikas on keelatud</string>

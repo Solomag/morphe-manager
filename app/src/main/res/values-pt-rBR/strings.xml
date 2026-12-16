@@ -311,7 +311,7 @@
     <string name="home_app_info_no_saved_apk">Nenhum APK salvo. A modificação exigirá selecionar o arquivo APK novamente</string>
     <string name="home_version_requires_android">Requer Android %s+</string>
     <string name="home_apk_no_compatible_versions_title">Não suportado neste dispositivo</string>
-    <string name="home_apk_no_compatible_versions_message">&lt;b&gt;%1$s&lt;/b&gt; Não tem versões compatíveis para Android %2$s (API %3$s). Todas as versões declaradas exigem uma versão do Android mais recente</string>
+    <string name="home_apk_no_compatible_versions_message">&lt;b&gt;%1$s&lt;/b&gt; não tem versões compatíveis para Android %2$s (API %3$s). Todas as versões declaradas exigem uma versão do Android mais recente</string>
     <!-- Home Screen - Dialog 2: Download Instructions -->
     <string name="home_download_instructions_title">Baixar o APK original</string>
     <string name="home_download_instructions_finding">Procurando a página de download…</string>
@@ -324,10 +324,10 @@
     <string name="home_download_instructions_step2_search_note">O Morphe não se responsabiliza por esses sites. Ignore os que oferecem uma loja de aplicativos própria em vez de um arquivo APK</string>
     <string name="home_download_instructions_step3_search">Nesse site, baixe o APK da versão &lt;b&gt;%s&lt;/b&gt; e não a mais recente</string>
     <string name="home_download_instructions_step3_search_any">Nesse site, baixe o APK do aplicativo. É possível aplicar modificações em &lt;b&gt;Qualquer versão&lt;/b&gt;</string>
-    <string name="home_download_instructions_step2_github">Em &lt;b&gt;Assets&lt;/b&gt; da versão &lt;b&gt;%s&lt;/b&gt;, pressione o arquivo terminado em &lt;b&gt;.apk&lt;/b&gt;;</string>
-    <string name="home_download_instructions_step2_github_latest">Em &lt;b&gt;Assets&lt;/b&gt; da versão mais recente, pressione o arquivo terminado em &lt;b&gt;.apk&lt;/b&gt;;</string>
+    <string name="home_download_instructions_step2_github">Em &lt;b&gt;Assets&lt;/b&gt; da versão &lt;b&gt;%s&lt;/b&gt;, pressione o arquivo terminado em &lt;b&gt;.apk&lt;/b&gt;</string>
+    <string name="home_download_instructions_step2_github_latest">Em &lt;b&gt;Assets&lt;/b&gt; da versão mais recente, pressione o arquivo terminado em &lt;b&gt;.Apk&lt;/b&gt;;</string>
     <string name="home_download_instructions_step2_github_note">Se houver vários arquivos APK, escolha aquele com o nome %s ou o universal</string>
-    <string name="home_download_instructions_download_button_toast">Pressione o botão \"baixar\" no site, não aqui 😊</string>
+    <string name="home_download_instructions_download_button_toast">Pressione o download no site, e não aqui 😊</string>
     <string name="home_download_instructions_download_button_toast_2">Ótimo! Agora clique em continuar e vá para o site 👆</string>
     <string name="home_download_instructions_download_button_toast_3">A prática leva à perfeição e você está chegando lá 💪</string>
     <string name="home_download_instructions_download_button_toast_4">Ainda não chegou… ainda não chegou… 🙈</string>
@@ -433,7 +433,7 @@ Para obter os melhores resultados, este aplicativo recomenda modificar um &lt;b&
     <string name="home_low_disk_space_dialog_title">Pouco espaço</string>
     <!-- "%1$s" is the free storage and "%2$s" the amount patching needs, both in gigabytes. -->
     <string name="home_low_disk_space_dialog_message">Apenas %1$s GB de espaço de armazenamento livre disponível. A aplicação de modificações requer pelo menos %2$s GB de espaço livre para funcionar corretamente.</string>
-    <string name="home_low_disk_space_dialog_warning">Continuar pode resultar em um erro de \'arquivo não encontrado\' ou em um APK de saída corrompido</string>
+    <string name="home_low_disk_space_dialog_warning">Prosseguir pode resultar em um erro de \"arquivo não encontrado\" ou um APK de saída corrompido</string>
     <string name="home_simple_bundle_select_title">Selecione a fonte de modificações</string>
     <string name="home_simple_bundle_select_remember">Sempre use esta fonte para este aplicativo</string>
     <!-- Color picker -->
@@ -531,7 +531,7 @@ Para obter os melhores resultados, este aplicativo recomenda modificar um &lt;b&
     <string name="batch_patch_state_no_apk">Sem APK</string>
     <string name="batch_patch_state_no_patches">Sem modificações</string>
     <string name="batch_patch_state_no_selection">Nenhum selecionado</string>
-    <string name="batch_patch_no_selection">Nenhuma das modificações disponíveis estão selecionadas</string>
+    <string name="batch_patch_no_selection">Nenhuma das modificações disponíveis está selecionada</string>
     <string name="batch_patch_policy_install">Instalar quando terminar</string>
     <string name="batch_patch_policy_install_description">Instala cada aplicativo modificado assim que a fila terminar. Desativado deixa os APKs nesta tela</string>
     <string name="batch_patch_policy_mount">Montar quando terminar</string>
@@ -573,7 +573,7 @@ Para obter os melhores resultados, este aplicativo recomenda modificar um &lt;b&
     <string name="home_app_info_patches_replace_fail">Falha ao importar modificações: %s</string>
     <string name="home_app_info_repatch_no_original_apk">APK original não encontrado. Não é possível aplicar patch novamente neste aplicativo</string>
     <string name="home_app_info_original_package_name">Nome do pacote original</string>
-    <string name="home_app_info_applied_patches">Modificações aplicados</string>
+    <string name="home_app_info_applied_patches">Modificações aplicadas</string>
     <string name="home_app_info_patch_source_used">Fonte de patch utilizada</string>
     <string name="home_app_info_install_type_custom_installer">Instalador personalizado</string>
     <string name="home_app_info_install_type_system_installer">Instalador do sistema</string>
@@ -624,7 +624,7 @@ Para obter os melhores resultados, este aplicativo recomenda modificar um &lt;b&
     <string name="root_pre_patch_installer_description">Seu dispositivo tem acesso root. Escolha se este aplicativo deve ser modificado para montar em root ou instalação padrão</string>
     <string name="root_pre_patch_installer_mount_title">Modo de montagem root</string>
     <string name="root_pre_patch_installer_mount_description">Aplica patch para montagem via root e, em seguida, monta o APK sobre o aplicativo original correspondente. Sem necessidade de GmsCore</string>
-    <string name="root_mount_module_unmount_warning">Se o KernelSU tiver “Desmontar módulos por padrão” ativado, abra o KernelSU &gt; Superusuário &gt; o aplicativo que você montou &gt; Perfil &gt; Personalizado e desative “Desmontar módulos”. Caso contrário, o APK montado com patch pode não ter efeito, mesmo que o Morphe mostre que ele está montado</string>
+    <string name="root_mount_module_unmount_warning">Se o KernelSU tiver \"Desmontar módulos por padrão\" ativado, abra o KernelSU &gt; Superusuário &gt; o aplicativo que você montou &gt; Perfil &gt; Personalizado e desative \"Desmontar módulos\". Caso contrário, o APK montado com modificação pode não ter efeito, mesmo que o Morphe mostre que ele está montado</string>
     <string name="root_pre_patch_installer_standard_title">Modo de instalação padrão</string>
     <string name="root_pre_patch_installer_standard_description">Modifica como um APK normal com suporte ao GmsCore. Sua configuração de instalador é usada após a modificação</string>
     <!-- "%1$s" is where the setting is, such as "Settings > Installation > Patch mode", built from the names on those screens. "%2$s" is the option it is set to, such as "Ask every time". -->
@@ -663,9 +663,9 @@ Para obter os melhores resultados, este aplicativo recomenda modificar um &lt;b&
     <string name="patcher_field_io_peak">Pico de E/S de armazenamento</string>
     <string name="patcher_field_value_unknown">desconhecido</string>
     <!-- Value of "Libraries": the libraries this device cannot use were dropped from the patched APK -->
-    <string name="patcher_field_value_stripped">Removidas</string>
+    <string name="patcher_field_value_stripped">removidas</string>
     <!-- Value of "Libraries": every library was left in the patched APK -->
-    <string name="patcher_field_value_kept">Mantidas</string>
+    <string name="patcher_field_value_kept">mantidas</string>
     <string name="patcher_logs_waiting">Aguardando saída do log…</string>
     <string name="patcher_logs_lost">A saída do log não é mantida entre reinicializações do aplicativo</string>
     <string name="patcher_long_step_warning">Esta etapa pode demorar um pouco. Por favor, aguarde…</string>
@@ -746,7 +746,7 @@ A desinstalação apagará permanentemente todos os dados do aplicativo"</string
     <string name="battery_optimization_not_now">Não agora</string>
     <!-- Patcher Screen - Patcher Worker -->
     <string name="patcher_notification_title">Modificações em andamento...</string>
-    <string name="patcher_notification_text">Toque para retornar patcher</string>
+    <string name="patcher_notification_text">Toque para retornar ao patcher</string>
     <string name="patcher_stop_title">Parar de aplicar patch?</string>
     <string name="patcher_stop_discards">O progresso até agora será descartado e nada será instalado</string>
     <!-- Keeps the run going, the way out of a dialog that asks whether to stop it -->
